@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://getwhisprs.com/sitemap.xml
+Sitemap: https://getwhisprs.app/sitemap.xml

@@ -1,18 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://getwhisprs.com/</loc>
+    <loc>https://getwhisprs.app/</loc>
   </url>
   <url>
-    <loc>https://getwhisprs.com/privacy.html</loc>
+    <loc>https://getwhisprs.app/privacy.html</loc>
   </url>
   <url>
-    <loc>https://getwhisprs.com/terms.html</loc>
+    <loc>https://getwhisprs.app/terms.html</loc>
   </url>
   <url>
-    <loc>https://getwhisprs.com/community-guidelines.html</loc>
+    <loc>https://getwhisprs.app/community-guidelines.html</loc>
   </url>
   <url>
-    <loc>https://getwhisprs.com/support.html</loc>
+    <loc>https://getwhisprs.app/support.html</loc>
+  </url>
+  <url>
+    <loc>https://getwhisprs.app/child-safety.html</loc>
+  </url>
+  <url>
+    <loc>https://getwhisprs.app/data-deletion.html</loc>
   </url>
 </urlset>
