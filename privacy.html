@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Valeora Digital">
   <title>Privacy Policy | Whispr</title>
   <meta name="description" content="Privacy Policy for Whispr, an anonymous voice-chat app.">
   <meta name="robots" content="index, follow">
@@ -32,25 +33,25 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header legal-header" data-header>
     <nav class="nav-shell" aria-label="Main navigation">
-      <a class="brand" href="index.html" aria-label="Whispr home"><span class="brand-mark optional-asset" data-asset="assets/icons/whispr-app-icon.png" data-asset-webp="assets/icons/whispr-app-icon.webp" aria-hidden="true"><span>W</span></span><span>Whispr</span></a>
+      <a class="brand" href="index.html" aria-label="Whispr home"><span class="brand-mark" aria-hidden="true"><img src="assets/icons/whispr-app-icon.webp" width="32" height="32" alt="" decoding="async"></span><span>Whispr</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-nav-toggle><span class="sr-only">Open navigation</span><span></span><span></span></button>
       <div class="nav-links" id="site-menu" data-nav-menu>
         <a aria-current="page" href="privacy.html">Privacy</a>
         <a href="community-guidelines.html">Guidelines</a>
         <a href="support.html">Support</a>
-        <a class="nav-cta" href="index.html#download">Coming soon</a>
+        <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.getwhisprs.app">Get Whispr</a>
       </div>
     </nav>
   </header>
   <main id="main" class="legal-main">
     <section class="legal-hero">
-      <p class="eyebrow">Closed beta</p>
+      <p class="eyebrow">Whispr</p>
       <h1>Privacy Policy</h1>
       <p>How Whispr handles privacy for anonymous voice conversations.</p>
     </section>
     <article class="legal-content">
       <h2 id="who-operates-whispr">1. Who operates Whispr</h2>
-      <p>Whispr is developed and operated by Mehmet G&#246;r&#252;nmek in T&#252;rkiye. This notice explains the information used for anonymous voice conversations and safety. Contact <a href="mailto:mtgorunmek@outlook.com">mtgorunmek@outlook.com</a> for privacy questions. Whispr is for adults aged 18 and over. Anonymous use means your public identity is not displayed; it does not mean that no personal data is processed.</p>
+      <p>Whispr is developed and operated by Mehmet G&#246;r&#252;nmek in T&#252;rkiye. This notice explains the information used for anonymous voice conversations and safety. Contact <a href="mailto:support@getwhisprs.com">support@getwhisprs.com</a> for privacy questions. Whispr is for adults aged 18 and over. Anonymous use means your public identity is not displayed; it does not mean that no personal data is processed.</p>
 
       <h2 id="authentication-and-local-storage">2. Authentication and local storage</h2>
       <p>Firebase Authentication creates a random anonymous user identifier. Whispr stores the authenticated session on your device to maintain that identity across restarts where persisted data remains available. Local storage also holds onboarding completion and your selected language. No name, email address, phone number or public profile is required for ordinary anonymous use. If you email support, we receive your email address and the information you choose to send.</p>
@@ -65,7 +66,7 @@
       <p>Cloudflare Workers and SQLite Durable Objects process Firebase authentication tokens, anonymous participant identifiers, match references and technical authorization requests. Persistent records include session identifiers, random RTC channel names, assigned RTC identifiers, timing information, active-session leases and usage/rate-limit counters. These records authorize calls, limit abuse and control usage. The Agora App Certificate and server service-account credential are server secrets, not client credentials. Whispr does not intentionally store submitted Firebase bearer tokens or generated RTC token strings in its session tables.</p>
 
       <h2 id="advertising-and-technical-information">6. Advertising and technical information</h2>
-      <p>The Closed Beta configuration disables application-triggered Google Mobile Ads SDK initialization and all ad requests, including test banners. The native SDK remains bundled. Android includes a native SDK startup provider, and app measurement initialization is configured to be delayed. This is not a claim that the native SDK performs no independent processing or transmits no device data; device-level verification of this configuration is pending. Depending on configuration, Google may process IP addresses, device or advertising identifiers, interactions and diagnostics. IP addresses can reveal approximate location without precise-location permission. Whispr does not request precise location for matching. No separate Firebase Analytics or Crashlytics integration is configured. Earlier test APKs may still request Google test banners; test inventory and non-personalized requests do not prove zero SDK processing.</p>
+      <p>The current Android configuration disables application-triggered Google Mobile Ads SDK initialization and all ad requests, including test banners. The native SDK remains bundled. Android includes a native SDK startup provider, and app measurement initialization is configured to be delayed. This is not a claim that the native SDK performs no independent processing or transmits no device data; device-level verification of this configuration is pending. Depending on configuration, Google may process IP addresses, device or advertising identifiers, interactions and diagnostics. IP addresses can reveal approximate location without precise-location permission. Whispr does not request precise location for matching. No separate Firebase Analytics or Crashlytics integration is configured. Earlier test APKs may still request Google test banners; test inventory and non-personalized requests do not prove zero SDK processing.</p>
 
       <h2 id="providers-and-disclosures">7. Providers and disclosures</h2>
       <p>Google/Firebase provides authentication, database and advertising services; Agora provides real-time voice transport; Cloudflare provides authorization hosting and storage. Providers may process network information such as IP addresses, device information, diagnostics and security logs under their terms. Processing can take place outside T&#252;rkiye. Information may also be disclosed where legally required or necessary to address a substantiated safety issue. Provider processing and international-transfer safeguards must be considered separately from whether a public profile is shown.</p>
@@ -74,7 +75,7 @@
       <p>Queue documents are removed during successful matching or normal cancellation. Entries older than approximately 45 seconds are skipped by matching; this is not a guaranteed automatic deletion deadline. Automatic retention cleanup is not currently active for match records, anonymous user documents, reports, blocks or Cloudflare RTC session and counter records. Ending a call releases its active lease but does not erase its session history or usage counters. The approved retention periods are implementation targets, not operational deletion guarantees. Provider security logs and backups have separate retention arrangements.</p>
 
       <h2 id="requests-and-limitations">9. Requests and limitations</h2>
-      <p>Contact <a href="mailto:mtgorunmek@outlook.com">mtgorunmek@outlook.com</a> to submit access, correction or deletion requests. New Closed Beta builds also provide Settings &gt; Data Deletion, where you can prepare and explicitly confirm a request using your authenticated anonymous session. Older builds may require an update. Do not send passwords, Firebase ID tokens, RTC tokens, private keys or identity documents in ordinary support email. A claimed anonymous identifier or screenshot alone does not prove control of the associated session. If the session has been lost, it may not be possible to associate its data reliably. Receiving an email or a request reference does not mean ownership has been verified or data has been erased. Necessary safety or legal retention must have a specific justification and be limited; no seven-day completion guarantee is made.</p>
+      <p>Contact <a href="mailto:support@getwhisprs.com">support@getwhisprs.com</a> to submit access, correction or deletion requests. The Android app also provides Settings &gt; Data Deletion, where you can prepare and explicitly confirm a request using your authenticated anonymous session. Older builds may require an update. Do not send passwords, Firebase ID tokens, RTC tokens, private keys or identity documents in ordinary support email. A claimed anonymous identifier or screenshot alone does not prove control of the associated session. If the session has been lost, it may not be possible to associate its data reliably. Receiving an email or a request reference does not mean ownership has been verified or data has been erased. Necessary safety or legal retention must have a specific justification and be limited; no seven-day completion guarantee is made.</p>
 
       <h2 id="security-and-changes">10. Security and changes</h2>
       <p>Whispr uses authenticated service requests and access controls. These measures do not make the service risk-free and do not establish end-to-end encryption. Material changes will be reflected in this notice and, where necessary, brought to users' attention. Privacy acknowledgement is not blanket consent to unrelated processing.</p>
@@ -85,7 +86,7 @@
   <footer class="site-footer compact-footer">
     <div class="footer-inner">
       <nav class="footer-links" aria-label="Footer navigation"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="community-guidelines.html">Community Guidelines</a><a href="support.html">Support</a><a href="child-safety.html">Child Safety</a><a href="data-deletion.html">Data Deletion</a></nav>
-      <div class="footer-meta"><a href="mailto:mtgorunmek@outlook.com">mtgorunmek@outlook.com</a><span>&copy; 2026 Whispr.</span></div>
+      <div class="footer-meta"><a href="mailto:support@getwhisprs.com">support@getwhisprs.com</a><span>&copy; 2026 Whispr. A product by Valeora Digital.</span></div>
     </div>
   </footer>
   <script src="script.js"></script>
